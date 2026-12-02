@@ -101,3 +101,7 @@
 - Session HUD page: *Reset after* sets how many minutes without a cast start a new session (30 by default, 2 to 120).
 - A session also ends when you change zones (as soon as the zone changes, not at the next cast) and when you log out or switch characters. A /reload keeps it. A loading screen that has not told the zone yet does not count as a change.
 - Copy: shorter tooltips. *Reset after* says a zone change or a logout resets too, and the Reset session button has no tooltip any more. *Chime on cast* says it plays when the bobber lands, not when a fish bites. *Auto loot*: fishing only. The key's tooltip no longer says it does nothing in combat (it keeps doing what it did last). *Keep sound in the background* has no tooltip (it said what the label says). The page holding the cast button and the minimap button is *Buttons* (按鈕). zhTW says 商人 for the vendor, as the game does. enUS: *Equip a pole automatically*; chat says "Can't change that in combat."
+
+## 0.4.8 (2026-12-02)
+
+- Patch 12.1.7: the toc lists 120107 as well, so the game no longer shows the addon as out of date.
